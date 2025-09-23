@@ -1,0 +1,114 @@
+# Kotlin勉強会プロジェクト .gitignore
+
+# ビルド成果物
+*.jar
+*.war
+*.ear
+*.class
+build/
+out/
+target/
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ログファイル
+*.log
+logs/
+
+# 一時ファイル
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# 環境設定ファイル
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 依存関係
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# テスト結果
+test-results/
+coverage/
+.nyc_output/
+
+# OCI CLI設定（機密情報を含む可能性）
+.oci/
+oci_config
+
+# その他の一時ファイル
+*.bak
+*.backup
+*.orig
+*.rej
+*.patch
+
+# プロジェクト固有の除外ファイル
+# サンプル実行時に生成されるJARファイル
+samples/*/target/
+samples/*/*.jar
+
+# 発表資料の一時ファイル
+docs/blog/
+docs/presentation/

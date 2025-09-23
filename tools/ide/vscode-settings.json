@@ -1,0 +1,15 @@
+{
+  "kotlin.languageServer.enabled": true,
+  "kotlin.debugAdapter.enabled": true,
+  "kotlin.completion.snippets.enabled": true,
+  "kotlin.linting.enabled": true,
+  "kotlin.formatting.enabled": true,
+  "files.associations": {
+    "*.kt": "kotlin",
+    "*.kts": "kotlin"
+  },
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": true
+  }
+}
