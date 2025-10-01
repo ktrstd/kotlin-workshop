@@ -19,16 +19,16 @@ fun main() {
     println("偶数か: ${number.isEven()}")
     println("奇数か: ${number.isOdd()}")
     println("2乗: ${number.squared()}")
-    println("階乗: ${number.factorial()}")
+    println("階乗: ${5.factorial()}") // 5の階乗を計算
     
     // 3. リストの拡張関数
     println("\n3. リストの拡張関数")
-    val numbers = listOf(1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
+    val numbers = listOf(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 1, 2, 3) // 重複を含む
     println("数値リスト: $numbers")
     println("平均: ${numbers.average()}")
     println("中央値: ${numbers.median()}")
-    println("重複除去: ${numbers.distinct()}")
-    println("チャンク分割: ${numbers.chunked(3)}")
+    println("重複除去: ${numbers.unique()}")
+    println("チャンク分割: ${numbers.splitIntoChunks(3)}")
     
     // 4. 文字列の拡張関数
     println("\n4. 文字列の拡張関数")
@@ -143,7 +143,7 @@ fun Int.isOdd(): Boolean = this % 2 != 0
 fun Int.squared(): Int = this * this
 
 fun Int.factorial(): Long {
-    return if (this <= 1) 1 else this * (this - 1).factorial()
+    return if (this <= 1) 1L else this * (this - 1).factorial()
 }
 
 // リストの拡張関数
@@ -158,9 +158,9 @@ fun List<Int>.median(): Double {
     }
 }
 
-fun List<Int>.distinct(): List<Int> = this.distinct()
+fun List<Int>.unique(): List<Int> = this.distinct()
 
-fun List<Int>.chunked(size: Int): List<List<Int>> = this.chunked(size)
+fun List<Int>.splitIntoChunks(size: Int): List<List<Int>> = this.chunked(size)
 
 fun List<String>.filterLongNames(minLength: Int): List<String> = this.filter { it.length >= minLength }
 

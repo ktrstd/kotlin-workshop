@@ -42,9 +42,14 @@ Kotlin の基本構文を学習するためのサンプルコード集です。
 ## 実行方法
 
 ```bash
-# 各サンプルファイルを個別に実行
-kotlinc -script sample1.kts
-kotlinc -script sample2.kts
+kotlinc 01-variables.kt -include-runtime -d 01-variables.jar
+java -jar 01-variables.jar
+
+kotlinc 02-functions.kt -include-runtime -d 02-functions.jar
+java -jar 02-functions.jar
+
+kotlinc 03-null-safety.kt -include-runtime -d 03-null-safety.jar
+java -jar 03-null-safety.jar
 ```
 
 ## 学習のポイント

@@ -45,11 +45,11 @@ Kotlin のモダンな機能を学習するためのサンプルコード集で�
 ## 実行方法
 
 ```bash
-# Gradleプロジェクトとして実行
-./gradlew run
+kotlinc 01-data-classes.kt -include-runtime -d 01-data-classes.jar
+java -jar 01-data-classes.jar
 
-# または個別に実行
-kotlinc -script modern_sample1.kts
+kotlinc 02-extension-functions.kt -include-runtime -d 02-extension-functions.jar
+java -jar 02-extension-functions.jar
 ```
 
 ## 学習のポイント
